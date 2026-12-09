@@ -1,0 +1,28 @@
+name: First github actions workflow
+
+on:
+    push:
+        branches:
+            -main
+
+    workflow_dispatch:
+
+jobs:
+    welcome:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: welcome message
+              run: echo "welcome to github action!"
+
+            - name: show current date
+              run: date
+
+            - name: check python
+              run: python --version
+
+            - name: check node.js
+              run: node --version
+
+            - name: check git
+              run: git --version
