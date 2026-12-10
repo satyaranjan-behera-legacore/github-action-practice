@@ -7,7 +7,7 @@ const app = express();
 const PORT = Number(process.env.PORT) || 3001;
 
 app.get("/", (req, res) => {
-  res.send("Welcome! Node.js application is running successfully.");
+  res.send("Welcome! Node.js ci/cd pipeline application is running successfully.");
 });
 
 app.get("/health", (req, res) => {
