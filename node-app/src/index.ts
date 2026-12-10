@@ -6,6 +6,10 @@ const app = express();
 // Convert environment variable into a number
 const PORT = Number(process.env.PORT) || 3001;
 
+app.get("/", (req, res) => {
+  res.send("Welcome! Node.js application is running successfully.");
+});
+
 app.get("/health", (req, res) => {
     res.status(200).json({
         status: "UP",
